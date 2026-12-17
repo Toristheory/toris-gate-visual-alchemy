@@ -1,0 +1,25 @@
+# node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+build/
+*.tsbuildinfo
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editors
+.vscode/
+.idea/
+
+# os
+.DS_Store
+Thumbs.db
+
+# local scratch
+scratch/
+*.local.*
